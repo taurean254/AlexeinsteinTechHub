@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Courier New', Courier, monospace;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    background: #0a192f;
+    color: #00ff00;
+    line-height: 1.6;
+}
+header{
+    text-align: center;
+    padding: 2rem;
+    border-bottom: 2px solid #0088ff;
+}
+nav{
+    text-align: center;
+    justify-content: center;
+    gap: 2rem;
+    padding: 1rem;
+    flex-wrap: wrap;
+}
+nav a{
+    color: #00ff00;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border: 1px solid #0088ff;
+}
+nav a:hover{
+    background: #0088ff;
+}
+section{
+    margin: 2rem 0;
+    padding: 1.5rem;
+    border: 1px solid #0088ff;
+
+}
+.progess-bar{
+    width: 100%;
+    height: 20px;
+    background: #222;
+    margin: 1rem;
+
+}
+.progress{
+    height: 100%;
+    background: #00ff00;
+}
