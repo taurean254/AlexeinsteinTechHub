@@ -5,7 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Alexeinstein|BlockChain Engineer</title>
     <script src="https://kit.fontawesome.com/5cae1cbdec.js" crossorigin="anonymous"></script>
-    <link rel="stylesheet" href="#">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+
 </head>
 <body>
    <!--Terminal Header-->
@@ -60,9 +64,74 @@
     </nav>
 
     <!--Main content section-->
-    <main class="container"></main>
-    <footer>
-        <p>Built on Fedora 43 | Updated :[Date]</p>
-    </footer>
+    <main class="container">
+
+        <!--Hero section-->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="typewrite">
+                        <span class="prompt">$</span>
+                        <span class="command">whoami</span>
+                        <br>
+                        <span class="output">BlockChain Security Engineer | Researcher</span>
+                    </h1>
+                    <p class="hero-text">
+                        <span class="highlight">[root@fedora]:~$</span>Building secure
+                        decentralized systems.Documenting the journey from full-stack to 
+                        blockchain security.
+                    </p>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <div class="stat-value">85%</div>
+                            <div class="stat-label">Odin Foundations</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-value">30+</div>
+                            <div class="stat-label">Security Labs</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-value">10</div>
+                            <div class="stat-label">Months Remaining</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-terminal">
+                    <div class="terminal-window">
+                        <div class="terminal-header-small">
+                            <span class="terminal-title-small">terminal</span>
+                        </div>
+                        <div class="terminal-body">
+                            <div class="terminal-line">
+                                <span class="prompt">$</span>
+                                <span class="command">nmap --script blockchain-scan</span>
+                            </div>
+                            <div class="terminal-output">
+                                PORT STATE SERVICE <br>
+                                8585/tcp open ethereum-rpc <br>
+                                3030/tcp open ethereum-p2p <br>
+                                8080/tcp open ganache <br>
+                            </div>
+                            <div class="terminal-line">
+                                <span class="prompt">$</span>
+                                <span class="command">slither audit.sol</span>
+                            </div>
+                            <div class="terminal-output success">
+                                ✓ No vulnerabilities found <br>
+                                ✓ security score: 97/100
+                            </div>
+                            <div class="cursor-line">
+                                <span class="prompt">$</span>
+                                <span class="cursor-blink">_</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--Learning Journey-->
+    </main>
+    
 </body>
 </html>
